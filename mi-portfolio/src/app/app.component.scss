@@ -1,0 +1,10 @@
+:host {
+  display: block;
+}
+
+$app-header-height: 72px;
+
+.app-main {
+  padding-top: $app-header-height;
+  min-height: 100vh;
+}
